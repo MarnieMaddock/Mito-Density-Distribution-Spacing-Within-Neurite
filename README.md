@@ -1,5 +1,7 @@
 # Mito-Density-Distribution-Spacing-Within-Neurite
 
+[![DOI](https://zenodo.org/badge/github/1270770463.svg)](https://doi.org/10.5281/zenodo.25820702)
+
 An ImageJ/Fiji macro for quantifying mitochondrial distribution along neurites from fluorescence microscopy images.
 
 The macro combines manual neurite tracing with automated mitochondrial segmentation to measure mitochondrial density, spacing, and coverage along individual neurites. Quality control images and ROI files are generated alongside summary output tables for downstream statistical analysis.
@@ -204,3 +206,7 @@ Plugins → Macros → Run...
 5. Follow the on-screen prompts.
 
 ---
+
+## Citation
+
+Image analysis was performed using a custom Fiji/ImageJ macro (Maddock, 2026), with source code and documentation available on GitHub and the archived software available through Zenodo https://doi.org/10.5281/zenodo.25820702.
